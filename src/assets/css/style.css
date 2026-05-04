@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alice&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+.font-vt323 {
+  font-family: "VT323", sans-serif !important;
+}
+.fira-code {
+  font-family: "Fira Code", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.font-heading {
+  font-family: "Alice", serif !important;
+}
+.font-body {
+  font-family: "Jost", sans-serif !important;
+}
+
+/* @layer components {
+  .custom-card {
+    @apply pl-9 text-white flex flex-col w-[900px] h-[186.2px] 
+      bg-[#1A1A26] rounded-lg shadow-[10px_10px_20px_rgba(0,0,0,0.8)] 
+      shadow-black border-2 border-[#46465A];
+  }
+}
+
+@layer components {
+  .custom-card2 {
+    @apply pl-9 text-white flex flex-col w-[900px] h-[266.2px] 
+      bg-[#1A1A26] rounded-lg shadow-[10px_10px_20px_rgba(0,0,0,0.8)] 
+      shadow-black border-2 border-[#46465A];
+  }
+} */
+
+
+.bg-pixel-stars {
+  position: relative;
+}
+
+.bg-pixel-stars::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../../../public/animated_pixel_stars.gif');
+  opacity: 0.3; /* Adjust for a lighter effect */
+  z-index: 0;
+}
+
+.container {
+  position: relative;
+  z-index: 1; /* Ensures content is above the background */
+}
+
+
+
+.scrollbar-thin-custom::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin-custom::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.scrollbar-thin-custom::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Global scrollbar (subtle) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9;
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbars inside Google Maps InfoWindow to avoid visual clutter */
+.gm-style-iw-d {
+  scrollbar-width: none;
+}
+.gm-style-iw-d::-webkit-scrollbar {
+  display: none;
+}
+.gm-style .gm-style-iw-c {
+  padding: 0 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14) !important;
+}
+.gm-style .gm-style-iw-d {
+  overflow: hidden !important;
+}
+.gm-style .gm-style-iw-t::after {
+  display: none;
+}
+.gm-ui-hover-effect {
+  display: none !important; /* hide default close; we render a custom one in-content */
+}
+.gm-style-iw-ch{
+  padding-top: 0px !important;
+}
